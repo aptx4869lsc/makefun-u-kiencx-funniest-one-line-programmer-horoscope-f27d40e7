@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-HOROSCOPE = "Mercury retrograde ends today, so your code review finally approves itself while you're asleep."
+HOROSCOPE = "Your sign warns of a sudden refactor: by Friday the mess you feared is gone, and so is the git history that could prove it was ever yours."
 
 
 def main() -> None:
@@ -12,4 +12,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 3

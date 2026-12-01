@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-HOROSCOPE = "Scorpio, this week you will finally fix the bug, and the bug will be that you shipped it."
+HOROSCOPE = "This week you will finally ship, and the stars will not ask for a rollback."
 
 
 def main() -> None:
@@ -12,4 +12,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 4

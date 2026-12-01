@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-HOROSCOPE = "Your sign warns of a refactor that will take one day and land as a pull request nobody reviews until spring."
+HOROSCOPE = "Scorpio, this week you will finally fix the bug, and the bug will be that you shipped it."
 
 
 def main() -> None:

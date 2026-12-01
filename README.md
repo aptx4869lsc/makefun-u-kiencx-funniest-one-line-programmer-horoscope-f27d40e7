@@ -9,5 +9,7 @@ Entry for the make.fun bounty [u-kiencx-funniest-one-line-programmer-horoscope-f
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python3 main.py
 ```
+
+Writes one line, a horoscope for a programmer, to `/output/entry.txt`.

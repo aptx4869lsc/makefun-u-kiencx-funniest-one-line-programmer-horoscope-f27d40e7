@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-HOROSCOPE = "Scorpio, the stars promise a clean merge: by Friday the bug you chased all week will be someone else's, and your name will be on the commit that broke it."
+HOROSCOPE = "Your sign warns of a refactor that will take one day and land as a pull request nobody reviews until spring."
 
 
 def main() -> None:

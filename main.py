@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-HOROSCOPE = "This week the stars promise a clean merge, but your teammate's branch is still out there, unshipped and unbothered."
+HOROSCOPE = "Mercury retrograde will reopen your old pull request, and the reviewer who closed it will remember your name."
 
 
 def main() -> None:
@@ -12,4 +12,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 11

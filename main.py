@@ -10,14 +10,12 @@ HOROSCOPE = (
     "Mercury retrograde will reopen your old pull request, "
     "and the reviewer who closed it will remember your name."
 )
-OUTPUT_DIR = "/output"
-OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
 
 
 def main() -> None:
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(HOROSCOPE)
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(HOROSCOPE + "\n")
 
 
 if __name__ == "__main__":
